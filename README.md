@@ -74,6 +74,7 @@ For examples of such work see the MSR conference's [Hall of Fame](http://2016.ms
 - [DbDeo](https://github.com/tushartushar/DbDeo) - Extract embedded SQL statements and detect database schema smells.
 - [Designite](http://www.designite-tools.com) - Compute source code metrics and detect a variety of implementation, design, and architecture smells for C#.
 - [DesigniteJava](https://github.com/tushartushar/DesigniteJava) - Compute source code metrics and detect a variety of implementation and design smells for Java.
+- [DevIndex](https://github.com/neomjs/devindex) - Neo.mjs-powered exploration of longitudinal public GitHub contribution activity among up to 50,000 high-activity accounts; heuristic sample, not a population census (documented methodology and opt-out).
 - [Diggit](https://github.com/jrfaller/diggit) - Agile Ruby Tool to analyze Git repositories.
 - [GitEvo](https://github.com/andrehora/gitevo) - Code evolution analysis for Git repositories.
 - [GrimoireLab](http://grimoirelab.github.io/) - Free/Libre/Open Source tools for Software Development Analytics.
